@@ -1,0 +1,3 @@
+D:\Tan\Source_Code\Visual_C++\FFT_EnhanceImage_CLR\FFT_Enha.0CFB7660\x64\Debug\FFT_EnhanceImage_CLR.vcxproj.AssemblyReference.cache
+D:\Tan\Source_Code\Visual_C++\FFT_EnhanceImage_CLR\FFT_Enha.0CFB7660\x64\Debug\FFTEnhanceImageCLR.MainForm.resources
+D:\Tan\Source_Code\Visual_C++\FFT_EnhanceImage_CLR\FFT_Enha.0CFB7660\x64\Debug\FFT_EnhanceImage_CLR.vcxproj.GenerateResource.cache

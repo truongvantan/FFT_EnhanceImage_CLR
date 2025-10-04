@@ -1,0 +1,27 @@
+﻿  MainForm.cpp
+D:\Tan\Source_Code\Visual_C++\FFT_EnhanceImage_CLR\MainForm.h(394,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'MainForm.cpp')
+  
+D:\Tan\Source_Code\Visual_C++\FFT_EnhanceImage_CLR\MainForm.h(395,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'MainForm.cpp')
+  
+D:\Tan\Source_Code\Visual_C++\FFT_EnhanceImage_CLR\MainForm.h(418,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'MainForm.cpp')
+  
+D:\Tan\Source_Code\Visual_C++\FFT_EnhanceImage_CLR\MainForm.h(419,9): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'MainForm.cpp')
+  
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(113,1): warning C4793: 'cv::cuda::GpuMat::GpuMat': function compiled as native:
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(113,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(511,1): warning C4793: 'cv::cuda::HostMem::HostMem': function compiled as native:
+C:\opencv\build\include\opencv2\core\cuda.inl.hpp(511,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\fast_math.hpp(205,1): warning C4793: '`anonymous namespace'::cvRound': function compiled as native:
+C:\opencv\build\include\opencv2\core\fast_math.hpp(205,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\fast_math.hpp(206,1): warning C4793: '`anonymous namespace'::cvRound': function compiled as native:
+C:\opencv\build\include\opencv2\core\fast_math.hpp(206,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\fast_math.hpp(327,1): warning C4793: '`anonymous namespace'::cvRound': function compiled as native:
+C:\opencv\build\include\opencv2\core\fast_math.hpp(327,1): warning C4793: 	Found an intrinsic not supported in managed code
+C:\opencv\build\include\opencv2\core\fast_math.hpp(328,1): warning C4793: '`anonymous namespace'::cvRound': function compiled as native:
+C:\opencv\build\include\opencv2\core\fast_math.hpp(328,1): warning C4793: 	Found an intrinsic not supported in managed code
+  MainForm.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  FFT_EnhanceImage_CLR.vcxproj -> D:\Tan\Source_Code\Visual_C++\FFT_EnhanceImage_CLR\x64\Debug\FFT_EnhanceImage_CLR.exe
